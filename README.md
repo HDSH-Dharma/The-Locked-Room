@@ -54,6 +54,6 @@ The rules, a file-by-file guide and how to add your own detective are in the [In
 
 Artificial Intelligence (AFL 2), Universitas Ciputra Surabaya.
 
-- **Dharma** ([@HDSH-Dharma](https://github.com/HDSH-Dharma)): team lead, AI detectives, logic and planning
+- **Dharma** ([@HDSH-Dharma](https://github.com/HDSH-Dharma)): AI detectives, logic and planning
 - **Alvaro Grevi Kumesan** ([@grevikumesan](https://github.com/grevikumesan)): game engine and interface
 - **Jason Christopher**: baselines, replay and evaluation
